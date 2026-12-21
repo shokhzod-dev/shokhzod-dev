@@ -34,6 +34,22 @@ A personal assistant that lives on a Windows PC and in Telegram, and talks in na
 
 ---
 
+### 🔤 Yangi alifbo ögirgiç — new Uzbek alphabet converter
+A free Windows app and web page that converts Uzbek text from the old Latin or Cyrillic script into the **new Uzbek alphabet** (Gʻ→Ğ, Oʻ→Ö, Sh→Ş, Ch→Ç).
+
+- 🔄 **Old Latin and Cyrillic → new alphabet**, handles every apostrophe variant and tricky cases (taʼlim, Is'hoq, ye/e and ts/s in Cyrillic)
+- 🟨 **Changed letters highlighted** live, as you type
+- 📄 **Word (.docx) conversion** that keeps formatting, tables, images, headers and footers; a 17 MB, 5,400-paragraph document converts in about 1 second
+- 🖥️ **One-click installer** with desktop shortcut, no admin rights, works offline
+- 🌗 Light and dark theme, UI fully in the new alphabet
+- 🧪 **50+ automated end-to-end tests** of the real app window
+
+▶️ [**Try it online**](https://shokhzod-dev.github.io/yangi-alifbo/) · ⬇️ [**Download for Windows**](https://github.com/shokhzod-dev/yangi-alifbo/releases/latest/download/YangiAlifbo.zip) · 📂 [Source code (MIT)](https://github.com/shokhzod-dev/yangi-alifbo)
+
+![C#](https://img.shields.io/badge/C%23_.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WinForms](https://img.shields.io/badge/WinForms-0078D4?style=flat-square&logo=windows&logoColor=white) ![WebView2](https://img.shields.io/badge/WebView2-0078D7?style=flat-square&logo=microsoftedge&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+
+---
+
 ### 🇷🇺 AI Russian Tutor — Telegram bot
 A Telegram bot that helps Uzbek speakers learn Russian.
 
@@ -60,6 +76,9 @@ A Telegram bot that helps Uzbek speakers learn Russian.
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![asyncio](https://img.shields.io/badge/asyncio_·_aiohttp-2C5BB4?style=for-the-badge&logo=aiohttp&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![C#](https://img.shields.io/badge/C%23_.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
