@@ -5,6 +5,7 @@
 🎙️ Voice-first AI assistants that work in **Uzbek**
 🤖 Telegram bots powered by **Google Gemini**
 🖥️ Desktop automation for Windows — fast, safe, whitelist-based
+💬 My own Telegram desktop client, built on **TDLib**
 🇺🇿 Based in Uzbekistan
 
 ---
@@ -50,6 +51,24 @@ A free Windows app and web page that converts Uzbek text from the old Latin or C
 
 ---
 
+### 💬 MyTelegram — personal Telegram client for Windows
+An unofficial Telegram desktop app with an Uzbek interface, built from scratch on Telegram's own library, **TDLib**.
+
+- 🔐 **Sign-in** with phone code, two-step password or email code; the local message database is encrypted with a key protected by **Windows DPAPI**
+- 💬 **Chats and messages** — history without gaps, bold/italic/links/code, replies, editing that keeps the formatting, deleting, forwarding
+- 🖼️ **Media** — photos, files, stickers, GIFs and videos; **voice messages** recorded and played inside the app, with a waveform
+- 🔔 **Windows notifications** that respect each chat's mute settings, a tray icon and an unread badge on the taskbar
+- ✍️ **Live details** — «typing…» both ways, drafts synced with the phone, reactions, pinned and archived chats
+- 🔎 **Search** in one chat or across all chats
+- 🛡️ **Safe by default** — received files open with a click only if they are harmless types (others are shown in their folder), hidden links ask before opening, invisible characters are stripped from file names
+- 🧪 **80+ automated tests**, all offline (TDLib is faked)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PySide6 (Qt)](https://img.shields.io/badge/PySide6_(Qt)-41CD52?style=flat-square&logo=qt&logoColor=white) ![TDLib](https://img.shields.io/badge/TDLib-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Windows API](https://img.shields.io/badge/Windows_API-0078D4?style=flat-square&logo=windows&logoColor=white)
+
+> 🔒 Source code is private.
+
+---
+
 ### 🇷🇺 AI Russian Tutor — Telegram bot
 A Telegram bot that helps Uzbek speakers learn Russian.
 
@@ -69,6 +88,7 @@ A Telegram bot that helps Uzbek speakers learn Russian.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![TDLib](https://img.shields.io/badge/TDLib-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Qt](https://img.shields.io/badge/PySide6_(Qt)-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 ![Vosk](https://img.shields.io/badge/Vosk_(offline_ASR)-2E7D32?style=for-the-badge&logo=audacity&logoColor=white)
