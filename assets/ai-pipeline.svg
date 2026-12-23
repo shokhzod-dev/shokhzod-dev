@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Jarvis voice pipeline"><title>Jarvis voice pipeline</title><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07060f"/>
+    <stop offset=".6" stop-color="#100a28"/>
+    <stop offset="1" stop-color="#0a0e22"/>
+  </linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#f5f3ff"/>
+    <stop offset=".55" stop-color="#c4b5fd"/>
+    <stop offset="1" stop-color="#818cf8"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity=".9"/>
+    <stop offset=".5" stop-color="#6366f1" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#2dd4bf" stop-opacity=".8"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#8b5cf6"/>
+    <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="girih" width="96" height="96" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#c4b5fd" stroke-width="1">
+      <rect x="30" y="30" width="36" height="36"/>
+      <rect x="30" y="30" width="36" height="36" transform="rotate(45 48 48)"/>
+      <circle cx="48" cy="48" r="7"/>
+      <path d="M0 48H22M74 48H96M48 0V22M48 74V96"/>
+    </g>
+  </pattern><clipPath id="c"><rect width="1200" height="270" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="270" fill="url(#bg)"/>
+  <rect width="1200" height="270" fill="url(#girih)" opacity=".04"/>
+  <text x="600.0" y="42" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13" letter-spacing="3" fill="#6b6890">HOW JARVIS HEARS YOU — A VOICE PIPELINE IN UZBEK</text>
+  <g>
+  <rect x="52" y="70" width="184" height="120" rx="16" fill="#0e0a22" stroke="url(#edge)" stroke-width="1.4"/>
+  <text x="144" y="102" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="2.5" fill="#2dd4bf">MIC</text>
+  <text x="144" y="138" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f5f3ff">You speak</text>
+  <text x="144" y="164" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a5a1c8">audio stays on the PC</text>
+  <rect x="52" y="70" width="184" height="120" rx="16" fill="#8b5cf6" opacity="0">
+    <animate attributeName="opacity" values="0;.14;0;0" keyTimes="0;.1;.2;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect>
+</g><path d="M242 130H274" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/><path d="M268 124L275 130L268 136" fill="none" stroke="#8b5cf6" stroke-width="1.5"/><g>
+  <rect x="280" y="70" width="184" height="120" rx="16" fill="#0e0a22" stroke="url(#edge)" stroke-width="1.4"/>
+  <text x="372" y="102" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="2.5" fill="#2dd4bf">WAKE WORD</text>
+  <text x="372" y="138" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f5f3ff">«Xey Jarvis»</text>
+  <text x="372" y="164" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a5a1c8">own ONNX model</text>
+  <rect x="280" y="70" width="184" height="120" rx="16" fill="#8b5cf6" opacity="0">
+    <animate attributeName="opacity" values="0;.14;0;0" keyTimes="0;.1;.2;1" dur="5s" begin="0.9s" repeatCount="indefinite"/></rect>
+</g><path d="M470 130H502" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/><path d="M496 124L503 130L496 136" fill="none" stroke="#8b5cf6" stroke-width="1.5"/><g>
+  <rect x="508" y="70" width="184" height="120" rx="16" fill="#0e0a22" stroke="url(#edge)" stroke-width="1.4"/>
+  <text x="600" y="102" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="2.5" fill="#2dd4bf">SPEECH → TEXT</text>
+  <text x="600" y="138" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f5f3ff">Gemini</text>
+  <text x="600" y="164" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a5a1c8">+ Vosk offline fallback</text>
+  <rect x="508" y="70" width="184" height="120" rx="16" fill="#8b5cf6" opacity="0">
+    <animate attributeName="opacity" values="0;.14;0;0" keyTimes="0;.1;.2;1" dur="5s" begin="1.8s" repeatCount="indefinite"/></rect>
+</g><path d="M698 130H730" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/><path d="M724 124L731 130L724 136" fill="none" stroke="#8b5cf6" stroke-width="1.5"/><g>
+  <rect x="736" y="70" width="184" height="120" rx="16" fill="#0e0a22" stroke="url(#edge)" stroke-width="1.4"/>
+  <text x="828" y="102" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="2.5" fill="#2dd4bf">BRAIN</text>
+  <text x="828" y="138" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f5f3ff">Gemini + tools</text>
+  <text x="828" y="164" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a5a1c8">memory · search · PC</text>
+  <rect x="736" y="70" width="184" height="120" rx="16" fill="#8b5cf6" opacity="0">
+    <animate attributeName="opacity" values="0;.14;0;0" keyTimes="0;.1;.2;1" dur="5s" begin="2.7s" repeatCount="indefinite"/></rect>
+</g><path d="M926 130H958" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/><path d="M952 124L959 130L952 136" fill="none" stroke="#8b5cf6" stroke-width="1.5"/><g>
+  <rect x="964" y="70" width="184" height="120" rx="16" fill="#0e0a22" stroke="url(#edge)" stroke-width="1.4"/>
+  <text x="1056" y="102" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="2.5" fill="#2dd4bf">VOICE</text>
+  <text x="1056" y="138" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f5f3ff">edge-tts</text>
+  <text x="1056" y="164" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a5a1c8">parallel chunks</text>
+  <rect x="964" y="70" width="184" height="120" rx="16" fill="#8b5cf6" opacity="0">
+    <animate attributeName="opacity" values="0;.14;0;0" keyTimes="0;.1;.2;1" dur="5s" begin="3.6s" repeatCount="indefinite"/></rect>
+</g>
+  <rect x="72" y="199" width="1056" height="1.5" fill="url(#rule)" opacity=".7"/>
+  <circle r="5" fill="#2dd4bf"><animateMotion path="M72 200H1128" dur="4.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.9;1" dur="4.5s" repeatCount="indefinite"/></circle>
+  <text x="600.0" y="248" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a5a1c8">Answers start fast · it never stays silent · risky actions always ask for confirmation</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="268.5" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/></svg>

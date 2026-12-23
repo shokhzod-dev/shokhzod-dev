@@ -1,25 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:4c1d95,100:7c3aed&height=220&section=header&text=Shokhzod&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Voice%20Assistants%20%C2%B7%20Telegram%20Bots&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="assets/header.svg" width="100%" alt="Shokhzod — AI Engineer. Voice assistants, Telegram bots and Windows software in Uzbek." />
 
-<a href="https://github.com/shokhzod-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=AI+Engineer+%C2%B7+Python+%C2%B7+C%23;Voice-first+AI+assistants+in+Uzbek;Telegram+bots+powered+by+Google+Gemini;Desktop+software+for+Windows;2%2C200%2B+automated+tests+across+projects" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Location-Uzbekistan-4c1d95?style=flat-square&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-Applied_AI-6d28d9?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Language-Uzbek_NLP_%26_Speech-7c3aed?style=flat-square&logo=googletranslate&logoColor=white" />
-
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/shokhzod-masharipov/"><img src="https://img.shields.io/badge/LinkedIn-Shokhzod_Masharipov-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://t.me/shohzod_m"><img src="https://img.shields.io/badge/Telegram-@shohzod__m-4f46e5?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://github.com/shokhzod-dev"><img src="https://img.shields.io/badge/GitHub-shokhzod--dev-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://shokhzod-dev.github.io/yangi-alifbo/"><img src="https://img.shields.io/badge/Live_Demo-Yangi_Alifbo-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=shokhzod-dev&style=flat-square&color=7c3aed&label=Profile+Views" />
 <img src="https://img.shields.io/github/followers/shokhzod-dev?style=flat-square&color=6366f1&logo=github&label=Followers" />
@@ -27,77 +14,37 @@
 
 </div>
 
----
+<br/>
 
-## About
+<img src="assets/title-about.svg" width="100%" alt="01 About" />
 
-I'm an **AI engineer** building voice assistants, Telegram bots and Windows desktop software, mostly in **Python** and **C#**.
-
-I take products from idea to finished software: custom wake-word models, speech pipelines with fallbacks, a Telegram client built on TDLib, installers and release pages. Everything is covered by automated tests that run fully offline.
-
-- **AI & speech:** on-device wake-word detection, Uzbek speech recognition with an offline fallback, natural Uzbek text-to-speech, LLM-powered assistants on Google Gemini.
-- **Software engineering:** async Python, Qt desktop apps, C# / .NET, strict whitelist-based system control, encrypted local storage.
-- **Full stack:** Telegram bots, desktop UIs, web front ends and GitHub Pages deployments.
-- **Product mindset:** confirmation flows for risky actions, answers that start fast, daily backups and interfaces fully in Uzbek.
-
-**Open to:** AI engineering roles · freelance projects · Uzbek language technology · open-source collaboration
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,powershell&theme=dark" />
-
-**Frontend & Desktop**
-
-<img src="https://skillicons.dev/icons?i=qt,dotnet,windows&theme=dark" />
-
-**Backend & Databases**
-
-<img src="https://img.shields.io/badge/aiogram_3-4f46e5?style=flat-square&logo=telegram&logoColor=white" />
-<img src="https://img.shields.io/badge/asyncio_·_aiohttp-4338ca?style=flat-square&logo=aiohttp&logoColor=white" />
-<img src="https://img.shields.io/badge/TDLib-6366f1?style=flat-square&logo=telegram&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-4c1d95?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="assets/about.svg" width="100%" alt="whoami: Shokhzod, AI engineer from Uzbekistan. Voice assistants that speak natural Uzbek, Telegram bots powered by Google Gemini, Windows desktop software from idea to installer. 2,200+ tests, fully offline. Open to AI engineering roles, freelance and Uzbek language technology." />
 
 <br/><br/>
 
-**Cloud, DevOps & Tooling**
+<img src="assets/title-impact.svg" width="100%" alt="02 Impact" />
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" />
+<img src="assets/impact.svg" width="100%" alt="2,200+ automated tests · 4 products built end to end · about 1 second for a 17 MB Word file · 0 bytes of audio sent before the wake word" />
+
+<br/><br/>
+
+<img src="assets/title-projects.svg" width="100%" alt="03 Featured Projects" />
+
+<div align="center">
+<img src="assets/card-jarvis.svg" width="49%" alt="Jarvis — personal AI voice assistant, 1,700+ offline tests" />
+<img src="assets/card-mytelegram.svg" width="49%" alt="MyTelegram — Telegram client for Windows on TDLib, 80+ offline tests" />
+<a href="https://github.com/shokhzod-dev/yangi-alifbo"><img src="assets/card-alifbo.svg" width="49%" alt="Yangi Alifbo — new Uzbek alphabet converter, open source" /></a>
+<img src="assets/card-tutor.svg" width="49%" alt="AI Russian Tutor — Telegram bot, 400+ tests" />
+</div>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Pytest-6d28d9?style=flat-square&logo=pytest&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Pages-4c1d95?style=flat-square&logo=githubpages&logoColor=white" />
+<details>
+<summary><b>Project deep-dives: stack, scale, performance, security</b></summary>
 
-</div>
+<br/>
 
----
-
-## AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| **LLM applications** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Google Gemini for assistants, translation, grammar checking and lesson generation |
-| **Wake-word detection** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Custom on-device models trained on the owner's voice, ONNX Runtime + NumPy |
-| **Speech recognition** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Gemini transcription with a parallel backup model, offline Uzbek ASR with Vosk |
-| **Speech synthesis** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Natural Uzbek voices with edge-tts, parallel chunked synthesis for faster responses |
-| **Retrieval & search** | ![](https://img.shields.io/badge/Applied-6366f1?style=flat-square) | Web search with fresh, ranked sources via Tavily |
-| **Language technology** | ![](https://img.shields.io/badge/Applied-6366f1?style=flat-square) | Uzbek script conversion (Latin / Cyrillic → new alphabet), Uzbek ⇄ Russian learning tools |
-
-</div>
-
----
-
-## Featured Projects
-
-<details open>
+<details>
 <summary><b>Jarvis: personal AI voice assistant</b></summary>
 
 <br/>
@@ -177,58 +124,80 @@ It translates Uzbek ⇄ Russian with word notes and meaning variants (иду / �
 
 </details>
 
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shokhzod-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shokhzod-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" />
+</details>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=shokhzod-dev&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=8B949E&stroke=4C1D95&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<img src="assets/title-ai.svg" width="100%" alt="04 AI / ML" />
 
-</div>
+<img src="assets/ai-pipeline.svg" width="100%" alt="Jarvis voice pipeline: mic → own ONNX wake-word model → Gemini speech-to-text with Vosk offline fallback → Gemini brain with memory, search and PC tools → edge-tts voice in parallel chunks" />
 
----
+<details>
+<summary><b>Expertise by domain</b></summary>
 
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shokhzod-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" />
-
-</div>
-
----
-
-## Contribution Activity
+<br/>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shokhzod-dev&bg_color=0d1117&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&area_color=4c1d95&hide_border=true" width="100%" />
+| Domain | Proficiency | Details |
+|:---|:---:|:---|
+| **LLM applications** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Google Gemini for assistants, translation, grammar checking and lesson generation |
+| **Wake-word detection** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Custom on-device models trained on the owner's voice, ONNX Runtime + NumPy |
+| **Speech recognition** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Gemini transcription with a parallel backup model, offline Uzbek ASR with Vosk |
+| **Speech synthesis** | ![](https://img.shields.io/badge/Production-7c3aed?style=flat-square) | Natural Uzbek voices with edge-tts, parallel chunked synthesis for faster responses |
+| **Retrieval & search** | ![](https://img.shields.io/badge/Applied-6366f1?style=flat-square) | Web search with fresh, ranked sources via Tavily |
+| **Language technology** | ![](https://img.shields.io/badge/Applied-6366f1?style=flat-square) | Uzbek script conversion (Latin / Cyrillic → new alphabet), Uzbek ⇄ Russian learning tools |
 
 </div>
 
----
+</details>
 
-## Contribution Snake
+<br/>
+
+<img src="assets/title-stack.svg" width="100%" alt="05 Tech Stack" />
 
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,powershell,qt,dotnet,sqlite,git,github,githubactions,vscode,windows&perline=14&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Google_Gemini-6d28d9?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/aiogram_3-4f46e5?style=flat-square&logo=telegram&logoColor=white" />
+<img src="https://img.shields.io/badge/TDLib-6366f1?style=flat-square&logo=telegram&logoColor=white" />
+<img src="https://img.shields.io/badge/ONNX_Runtime-4338ca?style=flat-square&logo=onnx&logoColor=white" />
+<img src="https://img.shields.io/badge/Vosk-7c3aed?style=flat-square&logo=audacity&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-4c1d95?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/asyncio_·_aiohttp-4338ca?style=flat-square&logo=aiohttp&logoColor=white" />
+<img src="https://img.shields.io/badge/WebView2-6366f1?style=flat-square&logo=microsoftedge&logoColor=white" />
+<img src="https://img.shields.io/badge/Pytest-6d28d9?style=flat-square&logo=pytest&logoColor=white" />
+
+</div>
+
+<br/>
+
+<img src="assets/title-analytics.svg" width="100%" alt="06 GitHub Activity" />
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shokhzod-dev&show_icons=true&hide_border=true&bg_color=0d0a1f&title_color=a78bfa&icon_color=2dd4bf&text_color=c9c5ea&ring_color=8b5cf6" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shokhzod-dev&layout=compact&hide_border=true&bg_color=0d0a1f&title_color=a78bfa&text_color=c9c5ea" />
+
+<img src="https://streak-stats.demolab.com?user=shokhzod-dev&hide_border=true&background=0D0A1F&ring=8B5CF6&fire=2DD4BF&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=8B87B5&stroke=4C1D95&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shokhzod-dev&bg_color=0d0a1f&color=a78bfa&line=8b5cf6&point=2dd4bf&area=true&area_color=4c1d95&hide_border=true" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shokhzod-dev/shokhzod-dev/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shokhzod-dev/shokhzod-dev/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/shokhzod-dev/shokhzod-dev/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/shokhzod-dev/shokhzod-dev/output/github-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
----
+<br/>
 
-## Current Focus
+<img src="assets/title-focus.svg" width="100%" alt="07 Current Focus" />
 
 ```yaml
 building:
@@ -243,25 +212,19 @@ open_to:
   - AI engineering roles, freelance projects, open-source collaboration
 ```
 
----
+<br/>
 
-## Connect
+<img src="assets/title-connect.svg" width="100%" alt="08 Connect" />
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/shokhzod-masharipov/"><img src="https://img.shields.io/badge/LinkedIn-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://t.me/shohzod_m"><img src="https://img.shields.io/badge/Telegram-4f46e5?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://github.com/shokhzod-dev"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/shokhzod-dev"><img src="https://img.shields.io/badge/GitHub-0d0a1f?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://shokhzod-dev.github.io/yangi-alifbo/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-*"Build it, test it, ship it, in Uzbek."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0f0c29&height=120&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="Build it. Test it. Ship it — in Uzbek." />
 
 </div>
