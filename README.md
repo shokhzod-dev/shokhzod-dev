@@ -14,13 +14,6 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/2%2C200%2B-Automated_Tests-4c1d95?style=for-the-badge&labelColor=7c3aed" />
-<img src="https://img.shields.io/badge/4-Products_Shipped-4338ca?style=for-the-badge&labelColor=6366f1" />
-<img src="https://img.shields.io/badge/~1s-17_MB_Word_Doc-4c1d95?style=for-the-badge&labelColor=8b5cf6" />
-<img src="https://img.shields.io/badge/Uzbek-Voice_AI-4338ca?style=for-the-badge&labelColor=6d28d9" />
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=shokhzod-dev&style=flat-square&color=7c3aed&label=Profile+Views" />
 <img src="https://img.shields.io/github/followers/shokhzod-dev?style=flat-square&color=6366f1&logo=github&label=Followers" />
 <img src="https://img.shields.io/github/stars/shokhzod-dev?style=flat-square&color=8b5cf6&logo=github&label=Stars" />
