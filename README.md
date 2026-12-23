@@ -14,13 +14,6 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/shokhzod-masharipov/"><img src="https://img.shields.io/badge/LinkedIn-Shokhzod_Masharipov-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://t.me/shohzod_m"><img src="https://img.shields.io/badge/Telegram-@shohzod__m-4f46e5?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://github.com/shokhzod-dev"><img src="https://img.shields.io/badge/GitHub-shokhzod--dev-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://shokhzod-dev.github.io/yangi-alifbo/"><img src="https://img.shields.io/badge/Live_Demo-Yangi_Alifbo-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=shokhzod-dev&style=flat-square&color=7c3aed&label=Profile+Views" />
 <img src="https://img.shields.io/github/followers/shokhzod-dev?style=flat-square&color=6366f1&logo=github&label=Followers" />
 <img src="https://img.shields.io/github/stars/shokhzod-dev?style=flat-square&color=8b5cf6&logo=github&label=Stars" />
