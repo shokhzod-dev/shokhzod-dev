@@ -251,8 +251,6 @@ open_to:
 
 <a href="https://www.linkedin.com/in/shokhzod-masharipov/"><img src="https://img.shields.io/badge/LinkedIn-4338ca?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://t.me/shohzod_m"><img src="https://img.shields.io/badge/Telegram-4f46e5?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://github.com/shokhzod-dev"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://shokhzod-dev.github.io/yangi-alifbo/"><img src="https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 </div>
 
